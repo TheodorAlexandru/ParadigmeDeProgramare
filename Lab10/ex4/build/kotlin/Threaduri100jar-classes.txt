@@ -1,0 +1,1 @@
+/home/student/Teme/Lab10/ex4/build/classes/kotlin/main/com/pp/laborator/MainKt$main$1.class:/home/student/Teme/Lab10/ex4/build/classes/kotlin/main/com/pp/laborator/MainKt.class:/home/student/Teme/Lab10/ex4/build/classes/kotlin/main/com/pp/laborator/SimpleRunnable.class:/home/student/Teme/Lab10/ex4/build/classes/kotlin/main/com/pp/laborator/SimpleThread.class

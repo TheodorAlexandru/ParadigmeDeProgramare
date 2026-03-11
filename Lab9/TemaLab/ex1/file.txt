@@ -1,0 +1,6 @@
+#!/bin/bash
+
+set echo
+echo $1
+echo "nu vreau"
+echo "salut, ce faci?"

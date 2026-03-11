@@ -1,0 +1,2 @@
+[2025-06-27T22:10:33.383041367] Monica - Laptop: preț inițial 3000.0, reducere 15.0%, preț final 2550.0
+[2025-06-27T22:10:33.414297517] Theodor - Laptop: preț inițial 3000.0, reducere 15.0%, preț final 2550.0

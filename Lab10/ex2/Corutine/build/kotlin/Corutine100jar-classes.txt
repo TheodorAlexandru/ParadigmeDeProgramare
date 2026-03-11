@@ -1,0 +1,1 @@
+/home/student/Teme/Lab10/ex2/Corutine/build/classes/kotlin/main/MainKt$main$1.class:/home/student/Teme/Lab10/ex2/Corutine/build/classes/kotlin/main/MainKt.class
